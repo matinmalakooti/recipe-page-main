@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>recipe page main</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&family=Young+Serif&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Outfit", sans-serif;
+      margin: 0;
+      background-color: hsl(30, 54%, 90%);
+    }
+
+    .main {
+      display: flex;
+      justify-content: center;
+      padding:50px 0;
+    }
+
+    .recipe-container {
+      background-color: white;
+      width: 650px;
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 16px;
+    }
+
+    @media (max-width:768px) {
+      .main {
+        padding: 0;
+      }
+      .recipe-container {
+        border-radius: 0;
+      }
+    }
+
+
+      @media (max-width:430px) {
+      .main {
+        padding: 0;
+      }
+      .recipe-container {
+        padding: 30px;
+        padding-top: 0;
+        border-radius: 0;
+      }
+      .top-section {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+
+    @media (max-width:430px) {
+      .recipe-image {
+        scale: 125%;
+      }
+      }
+
+    .recipe-title {
+      font-family: "Young Serif", serif;
+      font-size: 36px;
+      font-weight: 400;
+      color: hsl(24, 5%, 18%);
+      margin-top: 24px;
+    }
+
+    .summary {
+      color:hsl(332, 51%, 32%);
+    }
+
+    .recipe-image {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+    .preparation-box {
+      margin: 16px 0;
+      background-color:hsl(330, 100%, 98%);
+      padding: 18px 16px;
+      border-radius: 8px;
+    }
+
+    .preparation-box-title {
+      margin-left: 16px;
+      font-weight: 700;
+      font-size: 18px;
+      color: hsl(332, 51%, 32%);
+    }
+
+    .preparation-list {
+      color: hsl(332, 51%, 32%);
+      line-height: 2.5;
+    }
+
+    .Preparation-details {
+      color: hsl(332, 51%, 32%);
+      font-size: 14px;
+    }
+
+    .Preparation-item {
+      font-weight: bold;
+      margin-left: 12px;
+    }
+
+    .ingredients-section {
+      border-bottom: 1px solid lightgray;
+    }
+
+    .ingredients-title {
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+      color: hsl(14, 45%, 36%);
+    }
+
+    .ingredients-items {
+      color:hsl(332, 51%, 32%);
+      line-height: 2.5;
+      margin-bottom: 20px;
+      margin-left: -14px;
+    }
+
+    .ingredients-details {
+      margin-left: 12px;
+    }
+
+    .instructions-title {
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+      color: hsl(14, 45%, 36%);
+    }
+
+    .instructions-list {
+      color: hsl(30, 10%, 34%);
+      font-weight: 600;
+      margin-left: -16px;
+      line-height: 2.3;
+      margin-bottom: 30px;
+    }
+
+    .instructions-list div{
+      margin-left: 14px;
+    }
+
+    .instructions-details {
+      color: hsl(332, 51%, 32%);
+      font-weight: 400;
+      font: 10px;
+    }
+
+    .instructions-section {
+      border-bottom: 1px solid lightgray;
+    }
+
+    .nutrition-title {
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+      color: hsl(14, 45%, 36%);
+    }
+
+    .nutrition-details {
+      color: hsl(332, 51%, 32%);
+    }
+
+    .nutrition-table {
+      line-height: 2;
+    }
+
+    .nutrition-table-box {
+      border-bottom: 1px solid lightgray;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 12px;
+    }
+
+    .nutrition-table-box-last {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 12px;
+    }
+
+    .nutrition-table-item {
+      color: hsl(332, 51%, 32%);
+      margin-left: 20px;
+    }
+
+    .nutrition-table-value {
+      font-weight: 600;
+      color: hsl(14, 45%, 36%)
+    }
+
+
+  </style>
+</head>
+<body>
+  <main class="main">
+    <div class="recipe-container">
+       <img class="recipe-image" src="images/image-omelette.jpeg" alt="">
+     <div class="recipe-content">
+      <div class="top-section">
+        <div class="recipe-title">Simple Omelette Recipe</div>
+        <p class="summary limit-text-to-2-lines">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optianlly filled with your choice of cheese,vegtables,or meats.</p>
+
+        <div class="preparation-box">
+         <div class="preparation-box-title">Preparation time</div>
+          <ul class="preparation-list">
+            <li><span class="Preparation-item">Total:</span><span class="Preparation-details"> Approximately 10 minutes</span></li>
+            <li><span class="Preparation-item">Preparation:</span><span class="Preparation-details"> 5 minutes</span></li>
+            <li><span class="Preparation-item">Cooking:</span><span class="Preparation-details"> 5 minutes</span></li>
+          </ul>
+        </div>
+
+        <div class="ingredients-section">
+          <h2 class="ingredients-title">Ingredients</h2>
+          <ul class="ingredients-items">
+            <li><span class="ingredients-details">2-3 large eggs</span></li>
+            <li><span class="ingredients-details">salt, to taste</span></li>
+            <li><span class="ingredients-details">Pepper, to taste</span></li>
+            <li><span class="ingredients-details">1 tablespoon of butter or oil</span></li>
+            <li><span class="ingredients-details">Optional fillings:cheese, diced vegetables, cooked meats ,herbs</span></li>
+          </ul>
+        </div>
+      </div>
+
+        <div class="middle-section">
+          <div class="instructions-section">
+          <h2 class="instructions-title">Instructions</h2>
+          <ol class="instructions-list">
+            <li><div><span class="instructions-items">Beat the eggs:</span><span class="instructions-details"> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</span></div></li>
+            <li><div><span class="instructions-items">Heat the pan:</span><span class="instructions-details"> Place a non-stick frying pan ocer medium heat and add butter or oil.</span></div></li>
+            <li><div><span class="instructions-items">Cook the omelette:</span><span class="instructions-details"> Once the butter is melted and bubbling, pour in the eggs. Tilt yhe pan to ensure the eggs evenly coat the surface.</span></div></li>
+            <li><div><span class="instructions-items">Add fillings (optinonal):</span><span class="instructions-details"> When the eggs begin to set at the edges but are still slighthly runny in the middle, sprinkle your chosen fillings over one half of the omelette. </span></div></li>
+            <li><div><span class="instructions-items">Fold and serve:</span><span class="instructions-details"> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</span></div></li>
+            <li><div><span class="instructions-items">Enjoy:</span><span class="instructions-details">Serve hot, with additional salt and pepper if needeed.</span></div></li>
+          </ol>
+        </div>
+         </div>
+
+        <div class="down-section">
+          <h2 class="nutrition-title">Nutrition</h2>
+          <div class="nutrition-details">The table below shows nutrition values per serving without the additional fillings.</div>
+          <div class="nutrition-table">
+            <div class="nutrition-table-box">
+              <div class="nutrition-table-item">Colories</div>
+              <div class="nutrition-table-value">277kcal</div>
+            </div>
+
+            <div class="nutrition-table-box">
+              <div class="nutrition-table-item">Carbs</div>
+              <div class="nutrition-table-value">0g</div>
+            </div>
+
+            <div class="nutrition-table-box">
+              <div class="nutrition-table-item">Protein</div>
+              <div class="nutrition-table-value">20g</div>
+            </div>
+
+            <div class="nutrition-table-box-last">
+              <div class="nutrition-table-item">Fat</div>
+              <div class="nutrition-table-value">22g</div>
+            </div>
+
+          </div>
+        </div>
+     </div>
+
+     </div>
+  </main>
+</body>
+</html>
